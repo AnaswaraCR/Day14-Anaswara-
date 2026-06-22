@@ -1,0 +1,18 @@
+# Environment
+.env
+
+# Python
+_pycache_/
+*.pyc
+
+# Virtual env
+venv/
+
+# ChromaDB
+chroma_db/
+
+# OS files
+.DS_Store
+
+# Streamlit
+.streamlit/
